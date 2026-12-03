@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Cores personalizadas — viram classes como bg-petro, text-petro, border-petro */
+@theme {
+  --color-petro: #ffc107;
+  --color-petro-dark: #141414;
+  --color-petro-darker: #0b0b0b;
+}
+
+/* Rolagem suave ao clicar nos links do menu */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-petro-darker text-neutral-100 antialiased;
+}
